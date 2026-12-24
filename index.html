@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should an EV score actually measure?</title>
+<meta name="description" content="How Voltranker scores electric cars in Pakistan: eight pillars, a worked value calculation, and where one number can mislead a buyer.">
+<meta property="og:title" content="What should an EV score actually measure?">
+<meta property="og:type" content="article">
+<style>
+@font-face{font-family:Poppins;src:url(fonts/poppins-400.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/poppins-600.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/poppins-700.woff2);font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;font:400 18px/1.75 Poppins,system-ui,sans-serif;color:#1c2740;background:#fff}
+header{background:#0a1f44;color:#fff}
+.in{max-width:760px;margin:0 auto;padding:0 20px}
+header .in{padding-top:28px;padding-bottom:56px}
+header a{color:#2be863;font-weight:700;text-decoration:none}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.15;margin:44px 0 16px;text-wrap:balance}
+header p{margin:0;color:#dbe3f2;font-size:20px;line-height:1.5}
+main{padding-top:32px;padding-bottom:48px}
+h2{font-size:28px;line-height:1.3;color:#0a1f44;margin:52px 0 12px}
+main a{color:#0b6b32}
+li{margin:8px 0}
+img{display:block;width:100%;height:auto;border-radius:10px;margin:28px 0}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:16px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 6px;border-bottom:1px solid #d9e0ec;text-align:right}
+th:first-child,td:first-child{text-align:left}
+tfoot td{font-weight:700;color:#0a1f44;border-bottom:0}
+footer{background:#f1f4f9;font-size:15px}
+footer .in{padding-top:24px;padding-bottom:24px}
+footer a{color:#0b6b32}
+a:focus-visible{outline:3px solid #2be863;outline-offset:3px}
+@media(max-width:600px){body{font-size:17px}h2{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="in"><a href="https://voltranker.com/">Voltranker</a>
+<h1>What should an EV score actually measure?</h1>
+<p>Eight pillars, fixed weights, and the limits of putting one number on an electric car in Pakistan</p></div></header>
+<main class="in">
+<p>Three electric SUVs sit within a few lakh rupees of each other. One claims more range, another charges faster, and the third has the longer warranty. A score out of 100 promises to settle it. Whether it does depends on what went into the number.</p>
+<p>I work on <a href="https://voltranker.com/">Voltranker</a>, a site that scores electric and hybrid cars sold in Pakistan, so I have a stake in this. This story was written with the assistance of an AI writing program. Below is how our score works, a real calculation you can repeat, and the places where I would not trust the number on its own.</p>
+<h2>Why Pakistani buyers need a different yardstick</h2>
+<p>Electrified cars are no longer a niche here. A director at Master Changan Motors estimated that <a href="https://www.pakwheels.com/blog/pakistan-sold-over-50000-electrified-cars-in-2026-changan-executive-claims/">more than 50,000 were sold in Pakistan in the first 11 months of 2026</a>, or about one new car in five. That is an industry estimate that includes plug-in hybrids and range extenders, and it has not been checked against official sales data.</p>
+<p>Many of these cars come from brands that are new to local buyers. There is little used-car history to lean on, and a review from Europe or China says nothing about dealers, roads or summers here. So we ask eight questions of every car.</p>
+<h2>The eight pillars</h2>
+<p>Each pillar gets a mark out of 100. The marks are multiplied by fixed weights and added up. The weights are the same for every car.</p>
+<ul>
+<li><strong>Value, 22%.</strong> What does each kilometre of real-world range cost, compared with similar cars?</li>
+<li><strong>Reliability, 22%.</strong> How many years of vehicle warranty does the maker give?</li>
+<li><strong>Performance, 18%.</strong> How far does the car go in real use?</li>
+<li><strong>After-sales, 12%.</strong> How many official service centres are there?</li>
+<li><strong>Company trust, 12%.</strong> How long has the brand been in Pakistan?</li>
+<li><strong>Charging compatibility, 5%.</strong> How much DC fast-charging power can the car accept?</li>
+<li><strong>Road suitability, 5%.</strong> How much ground clearance does it have?</li>
+<li><strong>Market sentiment, 4%.</strong> What do owners say?</li>
+</ul>
+<img src="images/02-pillar-weights.png" width="1500" height="800" loading="lazy" alt="Bar chart of the pillar weights: value 22%, reliability 22%, performance 18%, after-sales 12%, company trust 12%, charging 5%, road suitability 5%, market sentiment 4%">
+<p>Value, reliability and performance make up 62 of the 100 points. Sentiment gets the least because opinion is the softest evidence of the eight.</p>
+<p>One label needs care. Our reliability pillar measures warranty length, not breakdowns. Most of these models have not been on Pakistani roads long enough for anyone to have good failure data. A long warranty shows how much risk the maker will carry, which is useful, but it is a stand-in.</p>
+<h2>How a measurement becomes a mark</h2>
+<p>Seven of the pillars use fixed bands. For performance, a real-world range of 450 km or more earns 100, 350 km earns 80, 250 km earns 60, 150 km earns 40, and anything less earns 20. Vehicle warranty works the same way: seven years earns 100, five years earns 80, three years earns 60.</p>
+<p>Here is an invented car, so you can follow the sum:</p>
+<table><thead><tr><th>Pillar</th><th>Mark</th><th>Weight</th><th>Points</th></tr></thead><tbody><tr><td>Value</td><td>75</td><td>22%</td><td>16.5</td></tr><tr><td>Reliability</td><td>80</td><td>22%</td><td>17.6</td></tr><tr><td>Performance</td><td>60</td><td>18%</td><td>10.8</td></tr><tr><td>After-sales</td><td>60</td><td>12%</td><td>7.2</td></tr><tr><td>Company trust</td><td>40</td><td>12%</td><td>4.8</td></tr><tr><td>Charging</td><td>80</td><td>5%</td><td>4.0</td></tr><tr><td>Road suitability</td><td>50</td><td>5%</td><td>2.5</td></tr><tr><td>Sentiment</td><td>60</td><td>4%</td><td>2.4</td></tr></tbody><tfoot><tr><td colspan="3">Total</td><td>65.8</td></tr></tfoot></table>
+<p>Now change one thing at a time. Extending the warranty from five years to seven adds 4.4 points. Raising peak fast-charging power from 65 kW to 100 kW adds only 1. That gap is a judgement we made about what matters in ownership, and you are free to disagree with it. Published weights let you see the judgement.</p>
+<h2>Value: a calculation you can repeat</h2>
+<p>Value is the one pillar where a car is marked against its rivals. We divide the starting ex-factory price by our estimate of real-world range, which gives the price of one kilometre of range.</p>
+<p>Take two cars from our <a href="https://voltranker.com/cars/mid-range-suv/">mid-range electric SUV group</a>, using December 2026 figures:</p>
+<ul>
+<li><strong>BYD Atto 2:</strong> PKR 72.9 lakh ÷ 277 km = about PKR 26,300 per km</li>
+<li><strong>BYD Atto 3 Advanced:</strong> PKR 89.9 lakh ÷ 298 km = about PKR 30,200 per km</li>
+</ul>
+<img src="images/03-value-example.png" width="1500" height="830" loading="lazy" alt="Bar chart of price per kilometre of range for eight mid-range electric SUVs, from PKR 23,175 for the Dongfeng Vigo to PKR 36,816 for the Jaecoo J6">
+<p>The cheapest range in this group of eight belongs to the Dongfeng Vigo, at about PKR 23,200 per km, so it earns 100. The most expensive belongs to the Jaecoo J6, at about PKR 36,800, so it earns 10. The others fall on a straight line between them. The Atto 2 lands at 79 and the Atto 3 at 54.</p>
+<p>That does not make the Atto 3 a worse car. It costs more for each kilometre, and this pillar measures nothing else. Cabin space, equipment and comfort are not in the sum, so a buyer who wants the larger car may be right to pay for it.</p>
+<p>Because the pillar is relative, a price cut on one car can move the value mark of every other car in its group.</p>
+<h2>Why the brochure range is not used</h2>
+<p>Range feeds both value and performance, which together carry 40% of the score. An optimistic figure would distort both.</p>
+<p>Brochure figures come from different lab tests. InsideEVs offers a <a href="https://insideevs.com/features/343231/heres-how-to-calculate-conflicting-ev-range-test-cycles-epa-wltp-nedc/">rough guide</a>: against the American EPA figure, the European WLTP number runs about 22% higher and the Chinese CLTC number about 35% higher. By that rule, a 500 km CLTC claim is nearer 370 km on the EPA test. The older NEDC test, still common in Pakistani brochures, is generous too.</p>
+<p>Then there is heat. When AAA tested three electric cars in a lab at 95°F (35°C), with the cabin set to 72°F, <a href="https://newsroom.aaa.com/2026/05/aaa-study-reveals-temperature-impacts-on-ev-and-hybrid-performance-efficiency-and-costs">driving range fell by 8.5% on average</a> compared with 75°F. Much of Pakistan gets hotter than that in summer, and motorway speed takes a further share.</p>
+<p>So we use a lower figure. The Atto 2 is advertised at 380 km on the NEDC test, and we score it at 277 km. Ours is an estimate, not a road test, and your own driving will move it. If you know a car's claimed range and test standard, you can <a href="https://voltranker.com/tools/range/">work out your own figure</a>.</p>
+<h2>Where the score can mislead you</h2>
+<p><strong>Some inputs are still provisional.</strong> Price and range have been collected car by car. Service-centre counts, years in Pakistan and owner sentiment have not yet been sourced for most cars, and the values on the site today are placeholders. Those three pillars carry 28% of the total. Some warranty and ground-clearance figures also still need checking. Until they are sourced, treat overall scores and close rankings as provisional.</p>
+<p><strong>Bands have edges.</strong> A car with 349 km of range earns 60 for performance, and one with 350 km earns 80. That single kilometre is worth 3.6 points overall. A gap of two or three points between cars should not decide anything.</p>
+<p><strong>Different powertrains do not compare well.</strong> A hybrid is marked on the distance it covers with a full tank. A plug-in hybrid is marked on electric range alone, so it looks weak on performance even though it can cross the country on petrol. Compare hybrids with hybrids and electric cars with electric cars.</p>
+<p><strong>Small groups exaggerate gaps.</strong> The best value car in a group gets 100 and the worst gets 10, even when the real difference is modest. Look at the rupees per kilometre as well as the mark. Cars that have no group yet are compared with the whole catalogue, so their value marks run on a different scale.</p>
+<p><strong>The score does not know you.</strong> It cannot see whether you have a driveway for a charger, need seven seats, or live four hours from the nearest dealer.</p>
+<h2>How to use any EV score</h2>
+<ol>
+<li>Start with your needs: budget, seats, daily distance, and whether you can charge at home.</li>
+<li>Use the score to cut a long list down to three or four cars of the same type.</li>
+<li>Open the breakdown. Find the two pillars you care about most and ignore the total.</li>
+<li>Check the claims that matter with the seller. Ask for the warranty terms in writing, and ask what would void them.</li>
+<li>Call the service centre nearest your home. Ask whether it works on that exact model and how long parts take.</li>
+<li>Drive the car with the air conditioning on, and compare the range display with the distance you actually cover.</li>
+</ol>
+<p>This works for our score and for anyone else's. If a site will not tell you its weights, its inputs or who pays it, its number is only an opinion.</p>
+<h2>What would make the number better</h2>
+<p>The biggest improvement would be real ownership evidence: battery health after three Pakistani summers, repair times, parts prices and warranty claims that were honoured or refused. No formula can replace that.</p>
+<p>Our <a href="https://voltranker.com/methodology/">full method, with every weight and band</a>, is public, and anyone can <a href="https://voltranker.com/challenge/">challenge a score</a>. Voltranker currently takes no money from carmakers or dealers.</p>
+<p>If you own an electric car in Pakistan, <a href="https://voltranker.com/contact/">tell us</a>: what do you know now that no score told you before you bought it?</p>
+</main>
+<footer><div class="in">Prices and range estimates are from December 2026. See current figures on <a href="https://voltranker.com/cars/">Voltranker</a>.</div></footer>
+</body>
+</html>
